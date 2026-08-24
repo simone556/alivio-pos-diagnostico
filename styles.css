@@ -1,0 +1,606 @@
+/* ===========================
+   VARIÁVEIS DE COR
+   =========================== */
+:root {
+    --primary-green: #5a8e5a;
+    --light-green: #a8c9a8;
+    --dark-green: #3d5f3d;
+    --cream: #f5f3f0;
+    --beige: #e8e5e0;
+    --dark-text: #2d3d2d;
+    --white: #ffffff;
+    --accent-green: #7ec87e;
+}
+
+/* ===========================
+   RESET E ESTILOS GLOBAIS
+   =========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--dark-text);
+    background-color: var(--cream);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===========================
+   HEADER / HERO SECTION
+   =========================== */
+.hero {
+    background: linear-gradient(135deg, var(--primary-green) 0%, var(--light-green) 100%);
+    color: var(--white);
+    padding: 100px 20px;
+    text-align: center;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.hero-content .subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    font-weight: 300;
+    opacity: 0.95;
+}
+
+.hero-content .description {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+    opacity: 0.9;
+}
+
+/* ===========================
+   BOTÕES
+   =========================== */
+.btn {
+    display: inline-block;
+    padding: 15px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background-color: var(--accent-green);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background-color: var(--dark-green);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.btn-cta {
+    background-color: var(--accent-green);
+    color: var(--white);
+    font-size: 1.1rem;
+    padding: 18px 50px;
+    margin: 20px auto;
+    display: block;
+    width: fit-content;
+}
+
+.btn-cta:hover {
+    background-color: var(--primary-green);
+    transform: scale(1.05);
+}
+
+/* ===========================
+   SEÇÃO: PRODUTOS
+   =========================== */
+.products {
+    padding: 80px 20px;
+    background-color: var(--white);
+}
+
+.products h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 60px;
+    color: var(--primary-green);
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-top: 40px;
+}
+
+/* CARDS DE PRODUTO */
+.product-card {
+    background-color: var(--beige);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* CARD DO APP */
+.app-card {
+    grid-column: span 1;
+}
+
+.app-preview {
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.phone-frame {
+    width: 150px;
+    height: 300px;
+    background-color: #000;
+    border-radius: 30px;
+    padding: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+.phone-notch {
+    width: 120px;
+    height: 25px;
+    background-color: #000;
+    border-radius: 0 0 20px 20px;
+    margin: 0 auto;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.phone-content {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+    color: var(--primary-green);
+}
+
+.app-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.app-subtitle {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.app-label {
+    background-color: var(--white);
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary-green);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.features-list {
+    text-align: left;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.feature-item:last-child {
+    border-bottom: none;
+}
+
+.check {
+    color: var(--accent-green);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.feature-item strong {
+    color: var(--dark-text);
+}
+
+/* CARDS DOS EBOOKS */
+.ebook-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.ebook-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.ebook-card h3 {
+    color: var(--primary-green);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.ebook-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--dark-text);
+    margin-bottom: 10px;
+}
+
+.ebook-subtitle {
+    font-size: 0.9rem;
+    color: var(--primary-green);
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.ebook-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--dark-text);
+    margin-bottom: 15px;
+}
+
+.ebook-list {
+    text-align: left;
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: var(--dark-text);
+}
+
+.ebook-list li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.ebook-list li:before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--primary-green);
+    font-weight: bold;
+}
+
+/* ===========================
+   SEÇÃO: BENEFÍCIOS
+   =========================== */
+.benefits {
+    padding: 80px 20px;
+    background-color: var(--cream);
+}
+
+.benefits-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.benefits-text h2 {
+    font-size: 2.2rem;
+    color: var(--primary-green);
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.benefits-text p {
+    font-size: 1.1rem;
+    color: var(--dark-text);
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.highlight-text {
+    background-color: var(--light-green);
+    color: var(--white);
+    padding: 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1.05rem;
+}
+
+.benefits-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mock-items {
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+
+.item-coffee {
+    font-size: 4rem;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.item-books {
+    font-size: 4rem;
+    position: absolute;
+    bottom: 30px;
+    left: 10px;
+    animation: float 3s ease-in-out 0.5s infinite;
+}
+
+.item-phone {
+    font-size: 4rem;
+    position: absolute;
+    bottom: 20px;
+    right: 30px;
+    animation: float 3s ease-in-out 1s infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* ===========================
+   SEÇÃO: TRANSFORMAÇÃO
+   =========================== */
+.transformation {
+    background-color: var(--primary-green);
+    color: var(--white);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.transformation-text {
+    font-size: 1.8rem;
+    font-weight: 600;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ===========================
+   SEÇÃO: CTA (CALL TO ACTION)
+   =========================== */
+.cta-section {
+    padding: 80px 20px;
+    background-color: var(--white);
+    text-align: center;
+}
+
+.cta-section h2 {
+    font-size: 2.5rem;
+    color: var(--primary-green);
+    margin-bottom: 20px;
+}
+
+.cta-description {
+    font-size: 1.2rem;
+    color: var(--dark-text);
+    margin-bottom: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-buttons {
+    margin: 40px 0;
+}
+
+.contact-info {
+    margin-top: 60px;
+    padding-top: 40px;
+    border-top: 2px solid var(--beige);
+}
+
+.contact-info p {
+    font-size: 1.1rem;
+    color: var(--dark-text);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.contact-links {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.contact-link.whatsapp {
+    background-color: #25d366;
+    color: var(--white);
+}
+
+.contact-link.whatsapp:hover {
+    background-color: #1ead50;
+    transform: scale(1.05);
+}
+
+.contact-link.email {
+    background-color: var(--primary-green);
+    color: var(--white);
+}
+
+.contact-link.email:hover {
+    background-color: var(--dark-green);
+    transform: scale(1.05);
+}
+
+/* ===========================
+   FOOTER
+   =========================== */
+.footer {
+    background-color: var(--dark-green);
+    color: var(--white);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer p {
+    margin: 10px 0;
+    font-size: 0.95rem;
+}
+
+.footer-text {
+    opacity: 0.9;
+    margin-top: 15px;
+}
+
+/* ===========================
+   RESPONSIVIDADE
+   =========================== */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content .subtitle {
+        font-size: 1.2rem;
+    }
+
+    .products h2,
+    .cta-section h2 {
+        font-size: 2rem;
+    }
+
+    .benefits-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .benefits-text h2 {
+        font-size: 1.8rem;
+    }
+
+    .transformation-text {
+        font-size: 1.4rem;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-links {
+        flex-direction: column;
+    }
+
+    .contact-link {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .btn-cta {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 60px 20px;
+        min-height: 400px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content .subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-content .description {
+        font-size: 0.95rem;
+    }
+
+    .products,
+    .benefits,
+    .cta-section {
+        padding: 50px 20px;
+    }
+
+    .products h2,
+    .cta-section h2 {
+        font-size: 1.6rem;
+    }
+
+    .btn {
+        padding: 12px 30px;
+        font-size: 0.9rem;
+    }
+
+    .mock-items {
+        width: 200px;
+        height: 200px;
+    }
+
+    .item-coffee,
+    .item-books,
+    .item-phone {
+        font-size: 2.5rem;
+    }
+}
